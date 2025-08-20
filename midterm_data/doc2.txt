@@ -1,0 +1,3 @@
+Regular Expressions (Regex) are powerful tools for pattern matching.
+They can find emails like test123@mail.com and dates such as 2025/01/15.
+Phone: 089-123-4567. NLP helps in text classification and sentiment analysis.

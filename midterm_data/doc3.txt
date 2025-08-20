@@ -1,0 +1,3 @@
+Bag-of-Words and TF-IDF are basic text representation methods.
+For example, 'cats' and 'cat' might be considered different without lemmatization.
+Send feedback to support@nlpapp.org before 15-09-2025. Call 02-222-3333.
